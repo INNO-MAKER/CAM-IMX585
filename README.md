@@ -111,8 +111,6 @@ ClearHDR is toggled at runtime via a single V4L2 control — no reboot or device
 | [`will127534/imx585-v4l2-driver`](https://github.com/will127534/imx585-v4l2-driver) | Public upstream IMX585 V4L2 kernel-driver source and setup documentation |
 | [`raspberry_pi_driver/imx585-runtime-pi5-libcamera0.6.0-debian13-20260719-233712.tar.gz`](./raspberry_pi_driver/imx585-runtime-pi5-libcamera0.6.0-debian13-20260719-233712.tar.gz) | libcamera 0.6.0 runtime package for Debian Trixie (install without recompiling) |
 | [`raspberry_pi_driver/imx585-runtime-pi5-libcamera0.6.0-debian13-20260719-233712.tar.gz.sha256`](./raspberry_pi_driver/imx585-runtime-pi5-libcamera0.6.0-debian13-20260719-233712.tar.gz.sha256) | SHA-256 verification file for the runtime package |
-| [`i2c-tools/`](./i2c-tools/) | Python utility for EEPROM read/write over I2C |
-| [`i2c-tools/README.md`](./i2c-tools/README.md) | EEPROM usage documentation |
 | [`mechanical/`](./mechanical/) | Mechanical design files |
 | [`mechanical/CAM-IMX585.stp`](./mechanical/CAM-IMX585.stp) | 3D model — STEP format (compatible with SolidWorks, Fusion 360, FreeCAD, etc.) |
 | [`CAM-IMX585-Mono-Color-User-Manual.pdf`](./CAM-IMX585-Mono-Color-User-Manual.pdf) | Hardware user manual (PDF) |
